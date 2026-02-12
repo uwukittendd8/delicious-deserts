@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delicious Deserts</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Poppins", Arial, sans-serif;
+            background: #fff8f3;
+            color: #3a2e2a;
+        }
+
+        /* Navigation */
+        nav {
+            background: #ffb88c;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+        }
+
+        nav h1 {
+            margin: 0;
+            color: #4a2c2a;
+        }
+
+        nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #4a2c2a;
+            font-weight: bold;
+        }
+
+        /* Hero Section */
+        header {
+            background: url('https://images.unsplash.com/photo-1505253216365-8a4f56a9b5c3') center/cover no-repeat;
+            height: 70vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+        }
+
+        header h2 {
+            font-size: 3.5rem;
+            margin: 0;
+        }
+
+        /* Sections */
+        section {
+            padding: 60px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #d46a43;
+            margin-bottom: 20px;
+        }
+
+        /* Menu Cards */
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .menu-item {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+
+        .menu-item h3 {
+            margin-top: 0;
+        }
+
+        /* Footer */
+        footer {
+            background: #4a2c2a;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <h1>Delicious Deserts</h1>
+        <div>
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <header>
+        <h2>Sweetness in Every Bite</h2>
+    </header>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>
+            At Delicious Deserts, we believe every treat should be unforgettable. 
+            Our desserts are handcrafted daily using fresh ingredients and a whole lot of love.
+            From rich chocolate cakes to fruity pastries, we create flavors that make people smile.
+        </p>
+    </section>
+
+    <section id="menu">
+        <h2>Our Menu</h2>
+
+        <div class="menu-grid">
+            <div class="menu-item">
+                <h3>Chocolate Lava Cake</h3>
+                <p>Warm, rich, and filled with molten chocolate.</p>
+            </div>
+
+            <div class="menu-item">
+                <h3>Strawberry Cheesecake</h3>
+                <p>Creamy cheesecake topped with fresh strawberries.</p>
+            </div>
+
+            <div class="menu-item">
+                <h3>Caramel Apple Pie</h3>
+                <p>A warm slice of comfort with a caramel drizzle.</p>
+            </div>
+
+            <div class="menu-item">
+                <h3>Vanilla Cupcakes</h3>
+                <p>Soft, fluffy, and topped with buttercream frosting.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: hello@deliciousdeserts.com</p>
+        <p>Phone: 555‑123‑4567</p>
+        <p>Visit us for a sweet experience!</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Delicious Deserts. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
